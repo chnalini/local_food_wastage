@@ -1,0 +1,1 @@
+(venv) PS C:\Users\chand\local_food_wastage> streamlit run app.py
